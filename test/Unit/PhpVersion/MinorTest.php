@@ -15,6 +15,8 @@ namespace Ergebnis\PhpCsFixer\Config\Test\Unit\PhpVersion;
 
 use Ergebnis\DataProvider;
 use Ergebnis\PhpCsFixer;
+use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\Test;
 use PHPUnit\Framework;
 
 /**
@@ -24,7 +26,7 @@ use PHPUnit\Framework;
  */
 final class MinorTest extends Framework\TestCase
 {
-    use PhpCsFixer\Config\Test\Util\Helper;
+    use Test\Util\Helper;
 
     /**
      * @dataProvider \Ergebnis\DataProvider\IntProvider::lessThanZero
@@ -37,7 +39,7 @@ final class MinorTest extends Framework\TestCase
             $value,
         ));
 
-        PhpCsFixer\Config\PhpVersion\Minor::fromInt($value);
+        PhpVersion\Minor::fromInt($value);
     }
 
     /**
@@ -51,7 +53,7 @@ final class MinorTest extends Framework\TestCase
             $value,
         ));
 
-        PhpCsFixer\Config\PhpVersion\Minor::fromInt($value);
+        PhpVersion\Minor::fromInt($value);
     }
 
     /**
@@ -76,7 +78,7 @@ final class MinorTest extends Framework\TestCase
      */
     public function testFromIntReturnsMinor(int $value): void
     {
-        $minor = PhpCsFixer\Config\PhpVersion\Minor::fromInt($value);
+        $minor = PhpVersion\Minor::fromInt($value);
 
         self::assertSame($value, $minor->toInt());
     }

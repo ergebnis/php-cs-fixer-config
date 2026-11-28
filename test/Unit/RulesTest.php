@@ -14,6 +14,8 @@ declare(strict_types=1);
 namespace Ergebnis\PhpCsFixer\Config\Test\Unit;
 
 use Ergebnis\PhpCsFixer;
+use Ergebnis\PhpCsFixer\Config\Rules;
+use Ergebnis\PhpCsFixer\Config\Test;
 use PHPUnit\Framework;
 
 /**
@@ -23,11 +25,11 @@ use PHPUnit\Framework;
  */
 final class RulesTest extends Framework\TestCase
 {
-    use PhpCsFixer\Config\Test\Util\Helper;
+    use Test\Util\Helper;
 
     public function testEmptyReturnsRules(): void
     {
-        $rules = PhpCsFixer\Config\Rules::empty();
+        $rules = Rules::empty();
 
         self::assertSame([], $rules->toArray());
     }
@@ -44,14 +46,14 @@ final class RulesTest extends Framework\TestCase
             'foo' => true,
         ];
 
-        $rules = PhpCsFixer\Config\Rules::fromArray($value);
+        $rules = Rules::fromArray($value);
 
         self::assertSame($value, $rules->toArray());
     }
 
     public function testMergeReturnsRulesMergedWithRules(): void
     {
-        $one = PhpCsFixer\Config\Rules::fromArray([
+        $one = Rules::fromArray([
             'bar' => [
                 'baz' => [
                     'qux',
@@ -61,7 +63,7 @@ final class RulesTest extends Framework\TestCase
             'foo' => true,
         ]);
 
-        $two = PhpCsFixer\Config\Rules::fromArray([
+        $two = Rules::fromArray([
             'bar' => [
                 'quux' => [],
             ],
@@ -74,7 +76,7 @@ final class RulesTest extends Framework\TestCase
         self::assertNotSame($one, $mutated);
         self::assertNotSame($two, $mutated);
 
-        $expected = PhpCsFixer\Config\Rules::fromArray([
+        $expected = Rules::fromArray([
             'bar' => [
                 'quux' => [],
             ],

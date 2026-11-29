@@ -13,7 +13,13 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config\Test\Unit;
 
-use Ergebnis\PhpCsFixer;
+use Ergebnis\PhpCsFixer\Config\Factory;
+use Ergebnis\PhpCsFixer\Config\Fixers;
+use Ergebnis\PhpCsFixer\Config\Name;
+use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\Rules;
+use Ergebnis\PhpCsFixer\Config\RuleSet;
+use Ergebnis\PhpCsFixer\Config\Test;
 use PhpCsFixer\Fixer;
 use PhpCsFixer\Runner;
 use PHPUnit\Framework;
@@ -34,59 +40,59 @@ use PHPUnit\Framework;
  */
 final class FactoryTest extends Framework\TestCase
 {
-    use PhpCsFixer\Config\Test\Util\Helper;
+    use Test\Util\Helper;
 
     public function testFromRuleSetThrowsRuntimeExceptionWhenCurrentPhpVersionIsLessThanTargetPhpVersion(): void
     {
-        $phpVersion = PhpCsFixer\Config\PhpVersion::create(
-            PhpCsFixer\Config\PhpVersion\Major::fromInt(\PHP_MAJOR_VERSION),
-            PhpCsFixer\Config\PhpVersion\Minor::fromInt(\PHP_MINOR_VERSION),
-            PhpCsFixer\Config\PhpVersion\Patch::fromInt(\PHP_RELEASE_VERSION + 1),
+        $phpVersion = PhpVersion::create(
+            PhpVersion\Major::fromInt(\PHP_MAJOR_VERSION),
+            PhpVersion\Minor::fromInt(\PHP_MINOR_VERSION),
+            PhpVersion\Patch::fromInt(\PHP_RELEASE_VERSION + 1),
         );
 
-        $ruleSet = PhpCsFixer\Config\RuleSet::create(
-            PhpCsFixer\Config\Fixers::empty(),
-            PhpCsFixer\Config\Name::fromString(self::faker()->word()),
+        $ruleSet = RuleSet::create(
+            Fixers::empty(),
+            Name::fromString(self::faker()->word()),
             $phpVersion,
-            PhpCsFixer\Config\Rules::fromArray([]),
+            Rules::fromArray([]),
         );
 
         $this->expectException(\RuntimeException::class);
         $this->expectExceptionMessage(\sprintf(
             'Current PHP version "%s" is less than targeted PHP version "%s".',
-            PhpCsFixer\Config\PhpVersion::current()->toString(),
+            PhpVersion::current()->toString(),
             $phpVersion->toString(),
         ));
 
-        PhpCsFixer\Config\Factory::fromRuleSet($ruleSet);
+        Factory::fromRuleSet($ruleSet);
     }
 
     /**
      * @dataProvider provideTargetPhpVersionLessThanOrEqualToCurrentPhpVersion
      */
-    public function testFromRuleSetCreatesConfigWhenCurrentPhpVersionIsEqualToOrGreaterThanTargetPhpVersion(PhpCsFixer\Config\PhpVersion $targetPhpVersion): void
+    public function testFromRuleSetCreatesConfigWhenCurrentPhpVersionIsEqualToOrGreaterThanTargetPhpVersion(PhpVersion $targetPhpVersion): void
     {
-        $customFixers = PhpCsFixer\Config\Fixers::fromFixers(
+        $customFixers = Fixers::fromFixers(
             $this->createStub(Fixer\FixerInterface::class),
             $this->createStub(Fixer\FixerInterface::class),
             $this->createStub(Fixer\FixerInterface::class),
         );
 
-        $rules = PhpCsFixer\Config\Rules::fromArray([
+        $rules = Rules::fromArray([
             'bar' => [
                 'baz' => true,
             ],
             'foo' => true,
         ]);
 
-        $ruleSet = PhpCsFixer\Config\RuleSet::create(
+        $ruleSet = RuleSet::create(
             $customFixers,
-            PhpCsFixer\Config\Name::fromString(self::faker()->word()),
+            Name::fromString(self::faker()->word()),
             $targetPhpVersion,
             $rules,
         );
 
-        $config = PhpCsFixer\Config\Factory::fromRuleSet($ruleSet);
+        $config = Factory::fromRuleSet($ruleSet);
 
         self::assertEquals($customFixers->toArray(), $config->getCustomFixers());
         self::assertEquals(Runner\Parallel\ParallelConfigFactory::detect(), $config->getParallelConfig());
@@ -96,13 +102,13 @@ final class FactoryTest extends Framework\TestCase
     }
 
     /**
-     * @return \Generator<int, array{0: PhpCsFixer\Config\PhpVersion}>
+     * @return \Generator<int, array{0: PhpVersion}>
      */
     public static function provideTargetPhpVersionLessThanOrEqualToCurrentPhpVersion(): iterable
     {
         $values = [
-            PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID - 1),
-            PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID),
+            PhpVersion::fromInt(\PHP_VERSION_ID - 1),
+            PhpVersion::fromInt(\PHP_VERSION_ID),
         ];
 
         foreach ($values as $value) {

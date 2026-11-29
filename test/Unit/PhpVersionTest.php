@@ -14,7 +14,8 @@ declare(strict_types=1);
 namespace Ergebnis\PhpCsFixer\Config\Test\Unit;
 
 use Ergebnis\DataProvider;
-use Ergebnis\PhpCsFixer;
+use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\Test;
 use PHPUnit\Framework;
 
 /**
@@ -28,17 +29,17 @@ use PHPUnit\Framework;
  */
 final class PhpVersionTest extends Framework\TestCase
 {
-    use PhpCsFixer\Config\Test\Util\Helper;
+    use Test\Util\Helper;
 
     public function testCreateReturnsPhpVersion(): void
     {
         $faker = self::faker();
 
-        $major = PhpCsFixer\Config\PhpVersion\Major::fromInt($faker->numberBetween(0));
-        $minor = PhpCsFixer\Config\PhpVersion\Minor::fromInt($faker->numberBetween(0, 99));
-        $patch = PhpCsFixer\Config\PhpVersion\Patch::fromInt($faker->numberBetween(0, 99));
+        $major = PhpVersion\Major::fromInt($faker->numberBetween(0));
+        $minor = PhpVersion\Minor::fromInt($faker->numberBetween(0, 99));
+        $patch = PhpVersion\Patch::fromInt($faker->numberBetween(0, 99));
 
-        $phpVersion = PhpCsFixer\Config\PhpVersion::create(
+        $phpVersion = PhpVersion::create(
             $major,
             $minor,
             $patch,
@@ -69,7 +70,7 @@ final class PhpVersionTest extends Framework\TestCase
             $value,
         ));
 
-        PhpCsFixer\Config\PhpVersion::fromInt($value);
+        PhpVersion::fromInt($value);
     }
 
     /**
@@ -78,22 +79,22 @@ final class PhpVersionTest extends Framework\TestCase
      */
     public function testFromIntReturnsPhpVersion(int $value): void
     {
-        $phpVersion = PhpCsFixer\Config\PhpVersion::fromInt($value);
+        $phpVersion = PhpVersion::fromInt($value);
 
         self::assertSame($value, $phpVersion->toInt());
     }
 
     public function testCurrentReturnsPhpVersion(): void
     {
-        $phpVersion = PhpCsFixer\Config\PhpVersion::current();
+        $phpVersion = PhpVersion::current();
 
         self::assertSame(\PHP_VERSION_ID, $phpVersion->toInt());
     }
 
     public function testIsLessThanReturnsFalseWhenValueIsGreater(): void
     {
-        $one = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID + 1);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID);
+        $one = PhpVersion::fromInt(\PHP_VERSION_ID + 1);
+        $two = PhpVersion::fromInt(\PHP_VERSION_ID);
 
         self::assertFalse($one->isLessThan($two));
     }
@@ -102,24 +103,24 @@ final class PhpVersionTest extends Framework\TestCase
     {
         $value = \PHP_VERSION_ID;
 
-        $one = PhpCsFixer\Config\PhpVersion::fromInt($value);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt($value);
+        $one = PhpVersion::fromInt($value);
+        $two = PhpVersion::fromInt($value);
 
         self::assertFalse($one->isLessThan($two));
     }
 
     public function testIsLessThanReturnsTrueWhenValueIsLess(): void
     {
-        $one = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID + 1);
+        $one = PhpVersion::fromInt(\PHP_VERSION_ID);
+        $two = PhpVersion::fromInt(\PHP_VERSION_ID + 1);
 
         self::assertTrue($one->isLessThan($two));
     }
 
     public function testIsSmallerThanReturnsFalseWhenValueIsGreater(): void
     {
-        $one = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID + 1);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID);
+        $one = PhpVersion::fromInt(\PHP_VERSION_ID + 1);
+        $two = PhpVersion::fromInt(\PHP_VERSION_ID);
 
         self::assertFalse($one->isSmallerThan($two));
     }
@@ -128,16 +129,16 @@ final class PhpVersionTest extends Framework\TestCase
     {
         $value = \PHP_VERSION_ID;
 
-        $one = PhpCsFixer\Config\PhpVersion::fromInt($value);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt($value);
+        $one = PhpVersion::fromInt($value);
+        $two = PhpVersion::fromInt($value);
 
         self::assertFalse($one->isSmallerThan($two));
     }
 
     public function testIsSmallerThanReturnsTrueWhenValueIsSmaller(): void
     {
-        $one = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID);
-        $two = PhpCsFixer\Config\PhpVersion::fromInt(\PHP_VERSION_ID + 1);
+        $one = PhpVersion::fromInt(\PHP_VERSION_ID);
+        $two = PhpVersion::fromInt(\PHP_VERSION_ID + 1);
 
         self::assertTrue($one->isSmallerThan($two));
     }

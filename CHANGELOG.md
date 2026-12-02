@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`6.68.0...main`][6.68.0...main].
 
+### Changed
+
+- Enabled the `multi_line_extends_each_single_line` option of the `class_definition` fixer ([#1620]), by [@localheinz]
+
 ## [`6.68.0`][6.68.0]
 
 For a full diff see [`6.67.0...6.68.0`][6.67.0...6.68.0].
@@ -2484,6 +2488,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1606]: https://github.com/ergebnis/php-cs-fixer-config/pull/1606
 [#1607]: https://github.com/ergebnis/php-cs-fixer-config/pull/1607
 [#1608]: https://github.com/ergebnis/php-cs-fixer-config/pull/1608
+[#1620]: https://github.com/ergebnis/php-cs-fixer-config/pull/1620
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

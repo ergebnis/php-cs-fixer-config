@@ -154,7 +154,7 @@ final class Php55Test extends ExplicitRuleSetTestCase
             ],
             'class_definition' => [
                 'inline_constructor_arguments' => true,
-                'multi_line_extends_each_single_line' => false,
+                'multi_line_extends_each_single_line' => true,
                 'single_item_single_line' => false,
                 'single_line' => false,
                 'space_before_parenthesis' => false,

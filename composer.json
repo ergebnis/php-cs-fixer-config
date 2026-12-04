@@ -24,7 +24,7 @@
     "kubawerlos/php-cs-fixer-custom-fixers": "~3.37.5"
   },
   "require-dev": {
-    "ergebnis/composer-normalize": "^2.58.0",
+    "ergebnis/composer-normalize": "^2.59.0",
     "ergebnis/data-provider": "^3.8.0",
     "ergebnis/license": "^2.11.0",
     "ergebnis/phpstan-rules": "^2.18.0",

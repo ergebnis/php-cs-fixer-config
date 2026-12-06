@@ -6,7 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
-For a full diff see [`6.69.0...main`][6.69.0...main].
+For a full diff see [`6.69.1...main`][6.69.1...main].
+
+## [`6.69.1`][6.69.1]
+
+For a full diff see [`6.69.0...6.69.1`][6.69.0...6.69.1].
 
 ### Fixed
 
@@ -2101,7 +2105,9 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [6.68.0]: https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.68.0
 [6.68.0...6.69.0]: https://github.com/ergebnis/php-cs-fixer-config/compare/6.68.0...6.69.0
 [6.69.0]: https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.0
-[6.69.0...main]: https://github.com/ergebnis/php-cs-fixer-config/compare/6.69.0...main
+[6.69.0...6.69.1]: https://github.com/ergebnis/php-cs-fixer-config/compare/6.69.0...6.69.1
+[6.69.1]: https://github.com/ergebnis/php-cs-fixer-config/releases/tag/6.69.1
+[6.69.1...main]: https://github.com/ergebnis/php-cs-fixer-config/compare/6.69.1...main
 
 [#3]: https://github.com/ergebnis/php-cs-fixer-config/pull/3
 [#14]: https://github.com/ergebnis/php-cs-fixer-config/pull/14

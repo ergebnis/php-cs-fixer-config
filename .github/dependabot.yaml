@@ -19,7 +19,7 @@ updates:
     open-pull-requests-limit: 10
     package-ecosystem: "composer"
     schedule:
-      interval: "weekly"
+      interval: "daily"
     versioning-strategy: "increase"
 
   - commit-message:

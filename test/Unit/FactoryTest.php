@@ -102,17 +102,17 @@ final class FactoryTest extends Framework\TestCase
     }
 
     /**
-     * @return \Generator<int, array{0: PhpVersion}>
+     * @return \Generator<string, array{0: PhpVersion}>
      */
     public static function provideTargetPhpVersionLessThanOrEqualToCurrentPhpVersion(): iterable
     {
         $values = [
-            PhpVersion::fromInt(\PHP_VERSION_ID - 1),
-            PhpVersion::fromInt(\PHP_VERSION_ID),
+            'current-php-version' => PhpVersion::fromInt(\PHP_VERSION_ID),
+            'current-php-version-minus-one' => PhpVersion::fromInt(\PHP_VERSION_ID - 1),
         ];
 
-        foreach ($values as $value) {
-            yield [
+        foreach ($values as $key => $value) {
+            yield $key => [
                 $value,
             ];
         }

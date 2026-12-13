@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c3782ff5c904df013c7148809d7fe94f",
+    "content-hash": "56f88eabe4093021fce19aca29aa8fbb",
     "packages": [
         {
             "name": "clue/ndjson-react",
@@ -4612,21 +4612,21 @@
         },
         {
             "name": "phpstan/phpstan-deprecation-rules",
-            "version": "2.0.6",
+            "version": "2.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-deprecation-rules.git",
-                "reference": "bcb050f0a5c923798ff408926ec5f9b9b59faafc"
+                "reference": "b0e238c8d05d309ef15064d83ee10426a33857a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-deprecation-rules/zipball/bcb050f0a5c923798ff408926ec5f9b9b59faafc",
-                "reference": "bcb050f0a5c923798ff408926ec5f9b9b59faafc",
+                "url": "https://api.github.com/repos/phpstan/phpstan-deprecation-rules/zipball/b0e238c8d05d309ef15064d83ee10426a33857a4",
+                "reference": "b0e238c8d05d309ef15064d83ee10426a33857a4",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.6"
+                "phpstan/phpstan": "^2.3.8"
             },
             "require-dev": {
                 "php-parallel-lint/php-parallel-lint": "^1.2",
@@ -4657,9 +4657,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-deprecation-rules/issues",
-                "source": "https://github.com/phpstan/phpstan-deprecation-rules/tree/2.0.6"
+                "source": "https://github.com/phpstan/phpstan-deprecation-rules/tree/2.0.7"
             },
-            "time": "2026-11-23T08:55:59+00:00"
+            "time": "2026-12-03T16:53:51+00:00"
         },
         {
             "name": "phpstan/phpstan-phpunit",

@@ -48,10 +48,16 @@ final class Fixers
     public static function fromIterable($iterable): self
     {
         if (!\is_array($iterable) && !$iterable instanceof \Traversable) {
+            $type = \gettype($iterable);
+
+            if (\is_object($iterable)) {
+                $type = \get_class($iterable);
+            }
+
             throw new \InvalidArgumentException(\sprintf(
                 'Expected iterable to be an array or implement %s, got %s instead.',
                 \Traversable::class,
-                \is_object($iterable) ? \get_class($iterable) : \gettype($iterable),
+                $type,
             ));
         }
 
@@ -59,10 +65,16 @@ final class Fixers
 
         foreach ($iterable as $iterated) {
             if (!$iterated instanceof Fixer\FixerInterface) {
+                $type = \gettype($iterated);
+
+                if (\is_object($iterated)) {
+                    $type = \get_class($iterated);
+                }
+
                 throw new \InvalidArgumentException(\sprintf(
                     'Expected iterable to contain only instances of %s, got %s instead.',
                     Fixer\FixerInterface::class,
-                    \is_object($iterated) ? \get_class($iterated) : \gettype($iterated),
+                    $type,
                 ));
             }
 

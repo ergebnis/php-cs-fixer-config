@@ -11,6 +11,7 @@ updates:
     cooldown:
       default-days: 7
       exclude:
+        - "ergebnis/*"
         - "friendsofphp/php-cs-fixer"
       semver-major-days: 7
       semver-minor-days: 7
@@ -29,6 +30,8 @@ updates:
       prefix: "github-actions"
     cooldown:
       default-days: 7
+      exclude:
+        - "ergebnis/*"
     directory: "/"
     groups:
       ergebnis:

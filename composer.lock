@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d07c45ce02a8fa7abf858a6d4bf5a8d9",
+    "content-hash": "fbad896ad243be8ef00cab448b8df319",
     "packages": [
         {
             "name": "clue/ndjson-react",
@@ -3833,29 +3833,29 @@
         },
         {
             "name": "ergebnis/rector-config",
-            "version": "0.8.0",
+            "version": "0.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-config.git",
-                "reference": "c4c8082e29133696c338a4b86449f4d1499b6702"
+                "reference": "4ce0988da813c413ef7e361850bf5fc8d05b3fa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/c4c8082e29133696c338a4b86449f4d1499b6702",
-                "reference": "c4c8082e29133696c338a4b86449f4d1499b6702",
+                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/4ce0988da813c413ef7e361850bf5fc8d05b3fa9",
+                "reference": "4ce0988da813c413ef7e361850bf5fc8d05b3fa9",
                 "shasum": ""
             },
             "require": {
                 "ergebnis/rector-rules": "~1.22.2",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
-                "rector/rector": "~2.9.7"
+                "rector/rector": "~2.9.8"
             },
             "require-dev": {
                 "ergebnis/composer-normalize": "^2.59.0",
                 "ergebnis/data-provider": "^3.9.0",
                 "ergebnis/license": "^2.11.0",
                 "ergebnis/php-cs-fixer-config": "^6.69.1",
-                "ergebnis/phpstan-rules": "^2.19.0",
+                "ergebnis/phpstan-rules": "^2.21.0",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "fakerphp/faker": "^1.24.1",
                 "infection/infection": "~0.26.6",
@@ -3871,7 +3871,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "0.8-dev"
+                    "dev-main": "0.9-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -3901,7 +3901,7 @@
                 "security": "https://github.com/ergebnis/rector-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-config"
             },
-            "time": "2026-12-24T10:24:08+00:00"
+            "time": "2026-12-28T17:43:04+00:00"
         },
         {
             "name": "ergebnis/rector-rules",
@@ -5185,21 +5185,21 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.7",
+            "version": "2.9.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c"
+                "reference": "b91fcfdf0819f67745cba0f46b90e5f88ea0f438"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/f6376070f17ac83465b97651d9645b9860dbac0c",
-                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/b91fcfdf0819f67745cba0f46b90e5f88ea0f438",
+                "reference": "b91fcfdf0819f67745cba0f46b90e5f88ea0f438",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.4|^8.0",
-                "phpstan/phpstan": "^2.4"
+                "phpstan/phpstan": "^2.4.1"
             },
             "conflict": {
                 "driftingly/rector-laravel": "*",
@@ -5232,7 +5232,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.7"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.8"
             },
             "funding": [
                 {
@@ -5240,7 +5240,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-18T15:21:15+00:00"
+            "time": "2026-12-28T14:02:24+00:00"
         },
         {
             "name": "sebastian/cli-parser",

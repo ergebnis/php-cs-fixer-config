@@ -142,6 +142,8 @@ final class Php73Test extends ExplicitRuleSetTestCase
                 'classes_opening_brace' => 'next_line_unless_newline_at_signature_end',
                 'control_structures_opening_brace' => 'same_line',
                 'functions_opening_brace' => 'next_line_unless_newline_at_signature_end',
+                'property_hook_body_opening_brace' => 'same_line',
+                'property_hook_list_opening_brace' => 'same_line',
             ],
             'cast_spaces' => [
                 'space' => 'single',
@@ -157,6 +159,7 @@ final class Php73Test extends ExplicitRuleSetTestCase
             'class_definition' => [
                 'inline_constructor_arguments' => true,
                 'multi_line_extends_each_single_line' => true,
+                'multi_line_minimum_number_of_items' => null,
                 'single_item_single_line' => false,
                 'single_line' => false,
                 'space_before_parenthesis' => false,
@@ -325,11 +328,16 @@ final class Php73Test extends ExplicitRuleSetTestCase
             'lowercase_static_reference' => true,
             'magic_constant_casing' => true,
             'magic_method_casing' => true,
-            'mb_str_functions' => true,
+            'mb_str_functions' => [
+                'functions' => [
+                    '@all',
+                ],
+            ],
             'method_argument_space' => [
                 'after_heredoc' => false,
                 'attribute_placement' => 'standalone',
                 'keep_multiple_spaces_after_comma' => false,
+                'minimum_number_of_parameters' => null,
                 'on_multiline' => 'ensure_single_line_for_single_argument',
             ],
             'method_chaining_indentation' => true,
@@ -342,6 +350,7 @@ final class Php73Test extends ExplicitRuleSetTestCase
                     'method',
                     'property',
                 ],
+                'omit_public_visibility_set_visibility_present' => false,
             ],
             'multiline_comment_opening_closing' => true,
             'multiline_control_structure_condition' => false,
@@ -908,6 +917,7 @@ final class Php73Test extends ExplicitRuleSetTestCase
             'standardize_increment' => true,
             'standardize_not_equals' => true,
             'statement_indentation' => [
+                'indent_multiline_statements' => false,
                 'stick_comment_to_next_continuous_control_statement' => false,
             ],
             'static_lambda' => true,

@@ -102,6 +102,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
             ],
             'blank_line_after_namespace' => true,
             'blank_line_after_opening_tag' => true,
+            'blank_line_after_statement' => false,
             'blank_line_before_statement' => [
                 'statements' => [
                     'break',
@@ -130,6 +131,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 ],
             ],
             'blank_line_between_import_groups' => false,
+            'blank_line_between_statement_groups' => false,
             'blank_lines_before_namespace' => [
                 'max_line_breaks' => 2,
                 'min_line_breaks' => 2,
@@ -196,6 +198,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
             'declare_strict_types' => [
                 'strategy' => 'enforce',
             ],
+            'define_call' => false,
             'dir_constant' => true,
             'doctrine_annotation_array_assignment' => [
                 'ignored_tags' => RuleSet\Doctrine::IGNORED_TAGS,
@@ -239,6 +242,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 'noise_remaining_usages' => true,
                 'noise_remaining_usages_exclude' => [],
             ],
+            'exit_parentheses' => false,
             'explicit_indirect_variable' => true,
             'explicit_string_variable' => true,
             'final_class' => true,
@@ -261,6 +265,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 'b_mode' => true,
             ],
             'full_opening_tag' => true,
+            'fully_multiline_array' => false,
             'fully_qualified_strict_types' => false,
             'function_declaration' => [
                 'closure_fn_spacing' => 'one',
@@ -316,6 +321,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
             ],
             'logical_operators' => true,
             'long_to_shorthand_operator' => true,
+            'long_to_shorthand_operator_for_complex_targets' => false,
             'lowercase_cast' => true,
             'lowercase_keywords' => true,
             'lowercase_static_reference' => true,
@@ -342,6 +348,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 ],
             ],
             'multiline_comment_opening_closing' => true,
+            'multiline_control_structure_condition' => false,
             'multiline_promoted_properties' => [
                 'keep_blank_lines' => false,
                 'minimum_number_of_parameters' => 2,
@@ -570,6 +577,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
             'php_unit_dedicate_assert_internal_type' => [
                 'target' => 'newest',
             ],
+            'php_unit_does_not_perform_assertions_annotation' => false,
             'php_unit_expectation' => [
                 'target' => 'newest',
             ],
@@ -589,6 +597,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 'target' => 'newest',
                 'use_class_const' => true,
             ],
+            'php_unit_scenario_annotation' => false,
             'php_unit_set_up_tear_down_visibility' => true,
             'php_unit_size_class' => false,
             'php_unit_strict' => false,
@@ -646,6 +655,8 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 'trait_import' => 'multi',
             ],
             'phpdoc_list_type' => true,
+            'phpdoc_multiline_shape' => false,
+            'phpdoc_multiline_throws' => false,
             'phpdoc_no_access' => true,
             'phpdoc_no_alias_tag' => [
                 'replacements' => [
@@ -659,6 +670,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
             'phpdoc_no_empty_return' => true,
             'phpdoc_no_package' => true,
             'phpdoc_no_useless_inheritdoc' => true,
+            'phpdoc_nullable_type' => false,
             'phpdoc_order' => [
                 'order' => [
                     'deprecated',
@@ -743,6 +755,7 @@ final class Php81Test extends ExplicitRuleSetTestCase
                 ],
                 'skip_unlisted_annotations' => false,
             ],
+            'phpdoc_shape_key_order' => false,
             'phpdoc_single_line_var_spacing' => true,
             'phpdoc_summary' => true,
             'phpdoc_tag_casing' => [
@@ -760,8 +773,10 @@ final class Php81Test extends ExplicitRuleSetTestCase
             'phpdoc_to_param_type' => false,
             'phpdoc_to_property_type' => false,
             'phpdoc_to_return_type' => false,
+            'phpdoc_trailing_comma_in_multiline_shape' => false,
             'phpdoc_trim' => true,
             'phpdoc_trim_consecutive_blank_line_separation' => true,
+            'phpdoc_type_indentation' => false,
             'phpdoc_types' => [
                 'exclude' => [],
                 'groups' => [

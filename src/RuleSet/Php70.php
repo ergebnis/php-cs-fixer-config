@@ -140,6 +140,11 @@ final class Php70
                 'class_keyword' => false,
                 'class_reference_name_casing' => true,
                 'clean_namespace' => true,
+                'colon_space' => [
+                    'space_before_case' => 'none',
+                    'space_before_named_argument' => 'ignore',
+                    'space_before_return_type' => 'none',
+                ],
                 'combine_consecutive_issets' => true,
                 'combine_consecutive_unsets' => true,
                 'combine_nested_dirname' => true,
@@ -390,12 +395,6 @@ final class Php70
                 'no_singleline_whitespace_before_semicolons' => true,
                 'no_space_around_double_colon' => true,
                 'no_spaces_after_function_name' => true,
-                'no_spaces_around_offset' => [
-                    'positions' => [
-                        'inside',
-                        'outside',
-                    ],
-                ],
                 'no_superfluous_elseif' => true,
                 'no_superfluous_phpdoc_tags' => [
                     'allow_hidden_params' => false,
@@ -756,9 +755,6 @@ final class Php70
                     'skip_named_var_tags' => false,
                 ],
                 'return_to_yield_from' => false,
-                'return_type_declaration' => [
-                    'space_before' => 'none',
-                ],
                 'self_accessor' => true,
                 'self_static_accessor' => true,
                 'semicolon_after_instruction' => true,
@@ -862,6 +858,10 @@ final class Php70
                 'space_after_semicolon' => [
                     'remove_in_empty_for_expressions' => false,
                 ],
+                'spaces_around_offset' => [
+                    'inside' => 'none',
+                    'outside' => 'none',
+                ],
                 'spaces_inside_parentheses' => [
                     'space' => 'none',
                 ],
@@ -883,7 +883,6 @@ final class Php70
                 'string_line_ending' => true,
                 'stringable_for_to_string' => false,
                 'switch_case_semicolon_to_colon' => true,
-                'switch_case_space' => true,
                 'switch_continue_to_break' => true,
                 'ternary_operator_spaces' => true,
                 'ternary_to_elvis_operator' => true,

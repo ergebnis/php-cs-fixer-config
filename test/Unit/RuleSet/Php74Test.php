@@ -601,7 +601,7 @@ final class Php74Test extends ExplicitRuleSetTestCase
             'php_unit_dedicate_assert_internal_type' => [
                 'target' => 'newest',
             ],
-            'php_unit_does_not_perform_assertions_annotation' => false,
+            'php_unit_does_not_perform_assertions_annotation' => true,
             'php_unit_expectation' => [
                 'target' => 'newest',
             ],

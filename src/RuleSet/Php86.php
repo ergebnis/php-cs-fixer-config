@@ -491,6 +491,7 @@ final class Php86
                         'others',
                         'return',
                         'switch_case',
+                        'ternary_condition',
                         'yield',
                         'yield_from',
                     ],

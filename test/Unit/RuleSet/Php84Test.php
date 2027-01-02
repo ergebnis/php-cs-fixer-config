@@ -513,6 +513,7 @@ final class Php84Test extends ExplicitRuleSetTestCase
                     'others',
                     'return',
                     'switch_case',
+                    'ternary_condition',
                     'yield',
                     'yield_from',
                 ],

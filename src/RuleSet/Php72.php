@@ -470,6 +470,7 @@ final class Php72
                         'others',
                         'return',
                         'switch_case',
+                        'ternary_condition',
                         'yield',
                         'yield_from',
                     ],

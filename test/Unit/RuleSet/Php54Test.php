@@ -484,6 +484,7 @@ final class Php54Test extends ExplicitRuleSetTestCase
                     'others',
                     'return',
                     'switch_case',
+                    'ternary_condition',
                 ],
             ],
             'no_unneeded_final_method' => [

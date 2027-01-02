@@ -677,7 +677,18 @@ final class Php83
                     'trait_import' => 'multi',
                 ],
                 'phpdoc_list_type' => true,
-                'phpdoc_multiline_shape' => false,
+                'phpdoc_multiline_shape' => [
+                    'exclude' => [],
+                    'include' => [
+                        'type',
+                    ],
+                    'minimum_number_of_keys' => 1,
+                    'shapes' => [
+                        'array',
+                        'list',
+                        'object',
+                    ],
+                ],
                 'phpdoc_multiline_throws' => false,
                 'phpdoc_no_access' => true,
                 'phpdoc_no_alias_tag' => [

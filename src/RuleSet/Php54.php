@@ -929,7 +929,7 @@ final class Php54
                 'standardize_increment' => true,
                 'standardize_not_equals' => true,
                 'statement_indentation' => [
-                    'indent_multiline_statements' => false,
+                    'indent_multiline_statements' => true,
                     'stick_comment_to_next_continuous_control_statement' => false,
                 ],
                 'static_lambda' => true,

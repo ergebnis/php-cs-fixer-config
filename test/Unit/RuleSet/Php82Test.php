@@ -211,7 +211,7 @@ final class Php82Test extends ExplicitRuleSetTestCase
             'declare_strict_types' => [
                 'strategy' => 'enforce',
             ],
-            'define_call' => false,
+            'define_call' => true,
             'dir_constant' => true,
             'doctrine_annotation_array_assignment' => [
                 'ignored_tags' => RuleSet\Doctrine::IGNORED_TAGS,

@@ -51,7 +51,7 @@ final class Php83
             )),
             $phpVersion,
             Rules::fromArray([
-                'ErickSkrauch/line_break_after_statements' => true,
+                'ErickSkrauch/line_break_after_statements' => false,
                 'PhpCsFixerCustomFixers/multiline_comment_opening_closing_alone' => true,
                 'PhpCsFixerCustomFixers/no_duplicated_array_key' => [
                     'ignore_expressions' => true,
@@ -82,7 +82,19 @@ final class Php83
                 ],
                 'blank_line_after_namespace' => true,
                 'blank_line_after_opening_tag' => true,
-                'blank_line_after_statement' => false,
+                'blank_line_after_statement' => [
+                    'statements' => [
+                        'declare',
+                        'do',
+                        'for',
+                        'foreach',
+                        'if',
+                        'match',
+                        'switch',
+                        'try',
+                        'while',
+                    ],
+                ],
                 'blank_line_before_statement' => [
                     'statements' => [
                         'break',

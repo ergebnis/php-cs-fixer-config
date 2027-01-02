@@ -780,7 +780,9 @@ final class Php53Test extends ExplicitRuleSetTestCase
                 ],
                 'skip_unlisted_annotations' => false,
             ],
-            'phpdoc_shape_key_order' => false,
+            'phpdoc_shape_key_order' => [
+                'case_sensitive' => false,
+            ],
             'phpdoc_single_line_var_spacing' => true,
             'phpdoc_summary' => true,
             'phpdoc_tag_casing' => [

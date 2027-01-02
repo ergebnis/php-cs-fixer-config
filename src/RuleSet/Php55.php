@@ -78,6 +78,7 @@ final class Php55
                 ],
                 'blank_line_after_namespace' => true,
                 'blank_line_after_opening_tag' => true,
+                'blank_line_after_statement' => false,
                 'blank_line_before_statement' => [
                     'statements' => [
                         'break',
@@ -106,6 +107,7 @@ final class Php55
                     ],
                 ],
                 'blank_line_between_import_groups' => false,
+                'blank_line_between_statement_groups' => false,
                 'blank_lines_before_namespace' => [
                     'max_line_breaks' => 2,
                     'min_line_breaks' => 2,
@@ -118,6 +120,8 @@ final class Php55
                     'classes_opening_brace' => 'next_line_unless_newline_at_signature_end',
                     'control_structures_opening_brace' => 'same_line',
                     'functions_opening_brace' => 'next_line_unless_newline_at_signature_end',
+                    'property_hook_body_opening_brace' => 'same_line',
+                    'property_hook_list_opening_brace' => 'same_line',
                 ],
                 'cast_spaces' => [
                     'space' => 'single',
@@ -133,6 +137,7 @@ final class Php55
                 'class_definition' => [
                     'inline_constructor_arguments' => true,
                     'multi_line_extends_each_single_line' => true,
+                    'multi_line_minimum_number_of_items' => null,
                     'single_item_single_line' => false,
                     'single_line' => false,
                     'space_before_parenthesis' => false,
@@ -140,6 +145,11 @@ final class Php55
                 'class_keyword' => false,
                 'class_reference_name_casing' => true,
                 'clean_namespace' => true,
+                'colon_space' => [
+                    'space_before_case' => 'none',
+                    'space_before_named_argument' => 'ignore',
+                    'space_before_return_type' => 'ignore',
+                ],
                 'combine_consecutive_issets' => true,
                 'combine_consecutive_unsets' => true,
                 'combine_nested_dirname' => false,
@@ -164,6 +174,7 @@ final class Php55
                 ],
                 'declare_parentheses' => true,
                 'declare_strict_types' => false,
+                'define_call' => false,
                 'dir_constant' => true,
                 'doctrine_annotation_array_assignment' => [
                     'ignored_tags' => Doctrine::IGNORED_TAGS,
@@ -207,6 +218,7 @@ final class Php55
                     'noise_remaining_usages' => true,
                     'noise_remaining_usages_exclude' => [],
                 ],
+                'exit_parentheses' => false,
                 'explicit_indirect_variable' => false,
                 'explicit_string_variable' => true,
                 'final_class' => true,
@@ -229,6 +241,7 @@ final class Php55
                     'b_mode' => true,
                 ],
                 'full_opening_tag' => true,
+                'fully_multiline_array' => false,
                 'fully_qualified_strict_types' => false,
                 'function_declaration' => [
                     'closure_fn_spacing' => 'one',
@@ -283,16 +296,22 @@ final class Php55
                 ],
                 'logical_operators' => true,
                 'long_to_shorthand_operator' => true,
+                'long_to_shorthand_operator_for_complex_targets' => false,
                 'lowercase_cast' => true,
                 'lowercase_keywords' => true,
                 'lowercase_static_reference' => true,
                 'magic_constant_casing' => true,
                 'magic_method_casing' => true,
-                'mb_str_functions' => true,
+                'mb_str_functions' => [
+                    'functions' => [
+                        '@all',
+                    ],
+                ],
                 'method_argument_space' => [
                     'after_heredoc' => false,
                     'attribute_placement' => 'standalone',
                     'keep_multiple_spaces_after_comma' => false,
+                    'minimum_number_of_parameters' => null,
                     'on_multiline' => 'ensure_single_line_for_single_argument',
                 ],
                 'method_chaining_indentation' => true,
@@ -304,8 +323,10 @@ final class Php55
                         'method',
                         'property',
                     ],
+                    'omit_public_visibility_set_visibility_present' => false,
                 ],
                 'multiline_comment_opening_closing' => true,
+                'multiline_control_structure_condition' => false,
                 'multiline_promoted_properties' => false,
                 'multiline_string_to_heredoc' => true,
                 'multiline_whitespace_before_semicolons' => [
@@ -388,12 +409,6 @@ final class Php55
                 'no_singleline_whitespace_before_semicolons' => true,
                 'no_space_around_double_colon' => true,
                 'no_spaces_after_function_name' => true,
-                'no_spaces_around_offset' => [
-                    'positions' => [
-                        'inside',
-                        'outside',
-                    ],
-                ],
                 'no_superfluous_elseif' => true,
                 'no_superfluous_phpdoc_tags' => [
                     'allow_hidden_params' => false,
@@ -530,6 +545,7 @@ final class Php55
                 'php_unit_dedicate_assert_internal_type' => [
                     'target' => 'newest',
                 ],
+                'php_unit_does_not_perform_assertions_annotation' => false,
                 'php_unit_expectation' => [
                     'target' => 'newest',
                 ],
@@ -549,6 +565,7 @@ final class Php55
                     'target' => 'newest',
                     'use_class_const' => true,
                 ],
+                'php_unit_scenario_annotation' => false,
                 'php_unit_set_up_tear_down_visibility' => true,
                 'php_unit_size_class' => false,
                 'php_unit_strict' => false,
@@ -606,6 +623,8 @@ final class Php55
                     'trait_import' => 'multi',
                 ],
                 'phpdoc_list_type' => true,
+                'phpdoc_multiline_shape' => false,
+                'phpdoc_multiline_throws' => false,
                 'phpdoc_no_access' => true,
                 'phpdoc_no_alias_tag' => [
                     'replacements' => [
@@ -619,6 +638,7 @@ final class Php55
                 'phpdoc_no_empty_return' => true,
                 'phpdoc_no_package' => true,
                 'phpdoc_no_useless_inheritdoc' => true,
+                'phpdoc_nullable_type' => false,
                 'phpdoc_order' => [
                     'order' => [
                         'deprecated',
@@ -703,6 +723,7 @@ final class Php55
                     ],
                     'skip_unlisted_annotations' => false,
                 ],
+                'phpdoc_shape_key_order' => false,
                 'phpdoc_single_line_var_spacing' => true,
                 'phpdoc_summary' => true,
                 'phpdoc_tag_casing' => [
@@ -720,8 +741,10 @@ final class Php55
                 'phpdoc_to_param_type' => false,
                 'phpdoc_to_property_type' => false,
                 'phpdoc_to_return_type' => false,
+                'phpdoc_trailing_comma_in_multiline_shape' => false,
                 'phpdoc_trim' => true,
                 'phpdoc_trim_consecutive_blank_line_separation' => true,
+                'phpdoc_type_indentation' => false,
                 'phpdoc_types' => [
                     'exclude' => [],
                     'groups' => [
@@ -754,7 +777,6 @@ final class Php55
                     'skip_named_var_tags' => false,
                 ],
                 'return_to_yield_from' => false,
-                'return_type_declaration' => false,
                 'self_accessor' => true,
                 'self_static_accessor' => true,
                 'semicolon_after_instruction' => true,
@@ -858,12 +880,17 @@ final class Php55
                 'space_after_semicolon' => [
                     'remove_in_empty_for_expressions' => false,
                 ],
+                'spaces_around_offset' => [
+                    'inside' => 'none',
+                    'outside' => 'none',
+                ],
                 'spaces_inside_parentheses' => [
                     'space' => 'none',
                 ],
                 'standardize_increment' => true,
                 'standardize_not_equals' => true,
                 'statement_indentation' => [
+                    'indent_multiline_statements' => false,
                     'stick_comment_to_next_continuous_control_statement' => false,
                 ],
                 'static_lambda' => true,
@@ -879,7 +906,6 @@ final class Php55
                 'string_line_ending' => true,
                 'stringable_for_to_string' => false,
                 'switch_case_semicolon_to_colon' => true,
-                'switch_case_space' => true,
                 'switch_continue_to_break' => true,
                 'ternary_operator_spaces' => true,
                 'ternary_to_elvis_operator' => true,

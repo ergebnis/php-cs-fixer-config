@@ -995,6 +995,7 @@ final class Php82
                         'arguments',
                         'array_destructuring',
                         'arrays',
+                        'closure_use',
                         'match',
                         'parameters',
                     ],

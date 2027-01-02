@@ -1006,6 +1006,7 @@ final class Php85
                         'arguments',
                         'array_destructuring',
                         'arrays',
+                        'closure_use',
                         'match',
                         'parameters',
                     ],

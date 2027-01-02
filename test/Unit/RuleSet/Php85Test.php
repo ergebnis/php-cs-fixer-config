@@ -646,7 +646,7 @@ final class Php85Test extends ExplicitRuleSetTestCase
                 'target' => 'newest',
                 'use_class_const' => true,
             ],
-            'php_unit_scenario_annotation' => false,
+            'php_unit_scenario_annotation' => true,
             'php_unit_set_up_tear_down_visibility' => true,
             'php_unit_size_class' => false,
             'php_unit_strict' => false,

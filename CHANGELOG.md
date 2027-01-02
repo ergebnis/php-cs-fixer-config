@@ -25,6 +25,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled and configured the `multiline_control_structure_condition` fixer ([#1676]), by [@localheinz]
 - Added `ternary_condition` to the `statements` option of the `no_unneeded_control_parentheses` fixer ([#1677]), by [@localheinz]
 - Enabled the `php_unit_does_not_perform_assertions_annotation` fixer in the `Config\RuleSet\Php71`, `Config\RuleSet\Php72`, `Config\RuleSet\Php73`, `Config\RuleSet\Php74`, `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1678]), by [@localheinz]
+- Enabled the `php_unit_scenario_annotation` fixer ([#1679]), by [@localheinz]
 
 ### Fixed
 
@@ -2551,6 +2552,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1676]: https://github.com/ergebnis/php-cs-fixer-config/pull/1676
 [#1677]: https://github.com/ergebnis/php-cs-fixer-config/pull/1677
 [#1678]: https://github.com/ergebnis/php-cs-fixer-config/pull/1678
+[#1679]: https://github.com/ergebnis/php-cs-fixer-config/pull/1679
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

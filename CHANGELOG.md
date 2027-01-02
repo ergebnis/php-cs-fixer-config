@@ -30,6 +30,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled and configured the `phpdoc_multiline_throws` fixer ([#1681]), by [@localheinz]
 - Enabled and configured the `phpdoc_nullable_type` fixer ([#1682]), by [@localheinz]
 - Enabled and configured the `phpdoc_shape_key_order` fixer ([#1683]), by [@localheinz]
+- Enabled and configured the `phpdoc_trailing_comma_in_multiline_shape` fixer ([#1684]), by [@localheinz]
 
 ### Fixed
 
@@ -2561,6 +2562,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1681]: https://github.com/ergebnis/php-cs-fixer-config/pull/1681
 [#1682]: https://github.com/ergebnis/php-cs-fixer-config/pull/1682
 [#1683]: https://github.com/ergebnis/php-cs-fixer-config/pull/1683
+[#1684]: https://github.com/ergebnis/php-cs-fixer-config/pull/1684
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

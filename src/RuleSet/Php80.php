@@ -807,7 +807,13 @@ final class Php80
                 'phpdoc_to_param_type' => false,
                 'phpdoc_to_property_type' => false,
                 'phpdoc_to_return_type' => false,
-                'phpdoc_trailing_comma_in_multiline_shape' => false,
+                'phpdoc_trailing_comma_in_multiline_shape' => [
+                    'shapes' => [
+                        'array',
+                        'list',
+                        'object',
+                    ],
+                ],
                 'phpdoc_trim' => true,
                 'phpdoc_trim_consecutive_blank_line_separation' => true,
                 'phpdoc_type_indentation' => false,

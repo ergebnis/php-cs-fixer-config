@@ -361,7 +361,7 @@ final class Php82Test extends ExplicitRuleSetTestCase
                 'after_heredoc' => false,
                 'attribute_placement' => 'standalone',
                 'keep_multiple_spaces_after_comma' => false,
-                'minimum_number_of_parameters' => null,
+                'minimum_number_of_parameters' => 2,
                 'on_multiline' => 'ensure_single_line_for_single_argument',
             ],
             'method_chaining_indentation' => true,

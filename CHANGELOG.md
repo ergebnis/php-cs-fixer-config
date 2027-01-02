@@ -22,6 +22,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled the `long_to_shorthand_operator_for_complex_targets` fixer ([#1673]), by [@localheinz]
 - Configured the `functions` option of the `mb_str_functions` fixer ([#1674]), by [@localheinz]
 - Set the `minimum_number_of_parameters` option of the `method_argument_space` fixer to `2` ([#1675]), by [@localheinz]
+- Enabled and configured the `multiline_control_structure_condition` fixer ([#1676]), by [@localheinz]
 
 ### Fixed
 
@@ -2545,6 +2546,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1673]: https://github.com/ergebnis/php-cs-fixer-config/pull/1673
 [#1674]: https://github.com/ergebnis/php-cs-fixer-config/pull/1674
 [#1675]: https://github.com/ergebnis/php-cs-fixer-config/pull/1675
+[#1676]: https://github.com/ergebnis/php-cs-fixer-config/pull/1676
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

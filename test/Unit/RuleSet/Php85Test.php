@@ -174,7 +174,7 @@ final class Php85Test extends ExplicitRuleSetTestCase
             'class_definition' => [
                 'inline_constructor_arguments' => true,
                 'multi_line_extends_each_single_line' => true,
-                'multi_line_minimum_number_of_items' => null,
+                'multi_line_minimum_number_of_items' => 2,
                 'single_item_single_line' => false,
                 'single_line' => false,
                 'space_before_parenthesis' => false,

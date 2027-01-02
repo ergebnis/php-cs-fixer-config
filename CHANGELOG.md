@@ -12,6 +12,10 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 
 - Updated `friendsofphp/php-cs-fixer` ([#1661]), by [@dependabot]
 
+### Fixed
+
+- Updated `friendsofphp/php-cs-fixer` ([#1662]), by [@dependabot]
+
 ## [`6.69.1`][6.69.1]
 
 For a full diff see [`6.69.0...6.69.1`][6.69.0...6.69.1].
@@ -2513,6 +2517,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1632]: https://github.com/ergebnis/php-cs-fixer-config/pull/1632
 [#1635]: https://github.com/ergebnis/php-cs-fixer-config/pull/1635
 [#1661]: https://github.com/ergebnis/php-cs-fixer-config/pull/1661
+[#1662]: https://github.com/ergebnis/php-cs-fixer-config/pull/1662
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`7.0.1...main`][7.0.1...main].
 
+### Fixed
+
+- Updated `friendsofphp/php-cs-fixer` ([#1689]), by [@dependabot]
+
 ## [`7.0.1`][7.0.1]
 
 For a full diff see [`7.0.0...7.0.1`][7.0.0...7.0.1].
@@ -2586,6 +2590,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1686]: https://github.com/ergebnis/php-cs-fixer-config/pull/1686
 [#1687]: https://github.com/ergebnis/php-cs-fixer-config/pull/1687
 [#1688]: https://github.com/ergebnis/php-cs-fixer-config/pull/1688
+[#1689]: https://github.com/ergebnis/php-cs-fixer-config/pull/1689
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

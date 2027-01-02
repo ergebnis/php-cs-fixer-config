@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ec49cc782db4611614e48422998e3f7e",
+    "content-hash": "bb9be866dc08c3cace91786a71f5ed15",
     "packages": [
         {
             "name": "clue/ndjson-react",
@@ -465,16 +465,16 @@
         },
         {
             "name": "friendsofphp/php-cs-fixer",
-            "version": "v3.96.2",
+            "version": "v3.96.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer.git",
-                "reference": "6f84ef8745ab3b021fccaf7cd0a242600a362022"
+                "reference": "0ef626ec8a03fef2adf8eda171ca7df064273bff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHP-CS-Fixer/PHP-CS-Fixer/zipball/6f84ef8745ab3b021fccaf7cd0a242600a362022",
-                "reference": "6f84ef8745ab3b021fccaf7cd0a242600a362022",
+                "url": "https://api.github.com/repos/PHP-CS-Fixer/PHP-CS-Fixer/zipball/0ef626ec8a03fef2adf8eda171ca7df064273bff",
+                "reference": "0ef626ec8a03fef2adf8eda171ca7df064273bff",
                 "shasum": ""
             },
             "require": {
@@ -557,7 +557,7 @@
             ],
             "support": {
                 "issues": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues",
-                "source": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/tree/v3.96.2"
+                "source": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/tree/v3.96.3"
             },
             "funding": [
                 {
@@ -565,7 +565,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2027-01-01T23:54:16+00:00"
+            "time": "2027-01-02T11:38:51+00:00"
         },
         {
             "name": "kubawerlos/php-cs-fixer-custom-fixers",

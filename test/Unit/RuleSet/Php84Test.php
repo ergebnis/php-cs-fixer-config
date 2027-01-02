@@ -257,7 +257,7 @@ final class Php84Test extends ExplicitRuleSetTestCase
                 'noise_remaining_usages' => true,
                 'noise_remaining_usages_exclude' => [],
             ],
-            'exit_parentheses' => false,
+            'exit_parentheses' => true,
             'explicit_indirect_variable' => true,
             'explicit_string_variable' => true,
             'final_class' => true,

@@ -992,6 +992,7 @@ final class Php80
                         'arguments',
                         'array_destructuring',
                         'arrays',
+                        'closure_use',
                         'match',
                         'parameters',
                     ],

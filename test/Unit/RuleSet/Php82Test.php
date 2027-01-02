@@ -1017,6 +1017,7 @@ final class Php82Test extends ExplicitRuleSetTestCase
                     'arguments',
                     'array_destructuring',
                     'arrays',
+                    'closure_use',
                     'match',
                     'parameters',
                 ],

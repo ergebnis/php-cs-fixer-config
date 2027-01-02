@@ -33,6 +33,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled and configured the `phpdoc_trailing_comma_in_multiline_shape` fixer ([#1684]), by [@localheinz]
 - Enabled the `phpdoc_type_indentation` fixer ([#1685]), by [@localheinz]
 - Set the `indent_multiline_statements` option of the `statement_indentation` fixer to `true` ([#1686]), by [@localheinz]
+- Added `closure_use` to the `elements` option of the `trailing_comma_in_multiline` fixer in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1687]), by [@localheinz]
 
 ### Fixed
 
@@ -2567,6 +2568,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1684]: https://github.com/ergebnis/php-cs-fixer-config/pull/1684
 [#1685]: https://github.com/ergebnis/php-cs-fixer-config/pull/1685
 [#1686]: https://github.com/ergebnis/php-cs-fixer-config/pull/1686
+[#1687]: https://github.com/ergebnis/php-cs-fixer-config/pull/1687
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

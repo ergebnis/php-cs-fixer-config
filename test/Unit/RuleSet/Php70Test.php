@@ -273,7 +273,7 @@ final class Php70Test extends ExplicitRuleSetTestCase
                 'b_mode' => true,
             ],
             'full_opening_tag' => true,
-            'fully_multiline_array' => false,
+            'fully_multiline_array' => true,
             'fully_qualified_strict_types' => false,
             'function_declaration' => [
                 'closure_fn_spacing' => 'one',

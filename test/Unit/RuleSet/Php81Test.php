@@ -708,7 +708,9 @@ final class Php81Test extends ExplicitRuleSetTestCase
                     'object',
                 ],
             ],
-            'phpdoc_multiline_throws' => false,
+            'phpdoc_multiline_throws' => [
+                'format' => 'multi',
+            ],
             'phpdoc_no_access' => true,
             'phpdoc_no_alias_tag' => [
                 'replacements' => [

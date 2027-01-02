@@ -18,7 +18,6 @@ use Ergebnis\PhpCsFixer\Config\Name;
 use Ergebnis\PhpCsFixer\Config\PhpVersion;
 use Ergebnis\PhpCsFixer\Config\Rules;
 use Ergebnis\PhpCsFixer\Config\RuleSet;
-use ErickSkrauch\PhpCsFixer;
 use PhpCsFixerCustomFixers\Fixer;
 
 /**
@@ -41,7 +40,6 @@ final class Php72
                 new Fixer\NoDuplicatedImportsFixer(),
                 new Fixer\PhpdocTypesCommaSpacesFixer(),
                 new Fixer\PhpUnitRequiresConstraintFixer(),
-                new PhpCsFixer\Fixer\Whitespace\LineBreakAfterStatementsFixer(),
             ),
             Name::fromString(\sprintf(
                 'ergebnis (PHP %d.%d)',
@@ -50,7 +48,6 @@ final class Php72
             )),
             $phpVersion,
             Rules::fromArray([
-                'ErickSkrauch/line_break_after_statements' => false,
                 'PhpCsFixerCustomFixers/multiline_comment_opening_closing_alone' => true,
                 'PhpCsFixerCustomFixers/no_duplicated_array_key' => [
                     'ignore_expressions' => true,

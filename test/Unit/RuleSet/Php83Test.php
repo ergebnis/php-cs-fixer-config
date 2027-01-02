@@ -18,7 +18,6 @@ use Ergebnis\PhpCsFixer\Config\Name;
 use Ergebnis\PhpCsFixer\Config\PhpVersion;
 use Ergebnis\PhpCsFixer\Config\Rules;
 use Ergebnis\PhpCsFixer\Config\RuleSet;
-use ErickSkrauch\PhpCsFixer;
 use PhpCsFixerCustomFixers\Fixer;
 
 /**
@@ -52,7 +51,6 @@ final class Php83Test extends ExplicitRuleSetTestCase
             new Fixer\PhpdocTypesCommaSpacesFixer(),
             new Fixer\PhpUnitRequiresConstraintFixer(),
             new Fixer\TypedClassConstantFixer(),
-            new PhpCsFixer\Fixer\Whitespace\LineBreakAfterStatementsFixer(),
         );
     }
 
@@ -73,7 +71,6 @@ final class Php83Test extends ExplicitRuleSetTestCase
     protected function expectedRules(): Rules
     {
         return Rules::fromArray([
-            'ErickSkrauch/line_break_after_statements' => false,
             'PhpCsFixerCustomFixers/multiline_comment_opening_closing_alone' => true,
             'PhpCsFixerCustomFixers/no_duplicated_array_key' => [
                 'ignore_expressions' => true,

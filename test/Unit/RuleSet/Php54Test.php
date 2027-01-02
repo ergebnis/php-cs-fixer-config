@@ -329,7 +329,18 @@ final class Php54Test extends ExplicitRuleSetTestCase
             'magic_method_casing' => true,
             'mb_str_functions' => [
                 'functions' => [
-                    '@all',
+                    'stripos',
+                    'stristr',
+                    'strlen',
+                    'strpos',
+                    'strrchr',
+                    'strripos',
+                    'strrpos',
+                    'strstr',
+                    'strtolower',
+                    'strtoupper',
+                    'substr',
+                    'substr_count',
                 ],
             ],
             'method_argument_space' => [

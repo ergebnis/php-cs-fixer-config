@@ -17,6 +17,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Set the `multi_line_minimum_number_of_items` option of the `class_definition` fixer to `2` ([#1668]), by [@localheinz]
 - Set the `space_before_named_argument` option of the `colon_space` fixer to `none` in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1669]), by [@localheinz]
 - Enabled the `define_call` fixer in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1670]), by [@localheinz]
+- Enabled the `exit_parentheses` fixer ([#1671]), by [@localheinz]
 
 ### Fixed
 
@@ -2535,6 +2536,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1668]: https://github.com/ergebnis/php-cs-fixer-config/pull/1668
 [#1669]: https://github.com/ergebnis/php-cs-fixer-config/pull/1669
 [#1670]: https://github.com/ergebnis/php-cs-fixer-config/pull/1670
+[#1671]: https://github.com/ergebnis/php-cs-fixer-config/pull/1671
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

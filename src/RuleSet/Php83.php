@@ -322,7 +322,20 @@ final class Php83
                 'magic_method_casing' => true,
                 'mb_str_functions' => [
                     'functions' => [
-                        '@all',
+                        'str_pad',
+                        'str_split',
+                        'stripos',
+                        'stristr',
+                        'strlen',
+                        'strpos',
+                        'strrchr',
+                        'strripos',
+                        'strrpos',
+                        'strstr',
+                        'strtolower',
+                        'strtoupper',
+                        'substr',
+                        'substr_count',
                     ],
                 ],
                 'method_argument_space' => [

@@ -321,7 +321,7 @@ final class Php54Test extends ExplicitRuleSetTestCase
             ],
             'logical_operators' => true,
             'long_to_shorthand_operator' => true,
-            'long_to_shorthand_operator_for_complex_targets' => false,
+            'long_to_shorthand_operator_for_complex_targets' => true,
             'lowercase_cast' => true,
             'lowercase_keywords' => true,
             'lowercase_static_reference' => true,

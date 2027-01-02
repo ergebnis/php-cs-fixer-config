@@ -31,6 +31,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled and configured the `phpdoc_nullable_type` fixer ([#1682]), by [@localheinz]
 - Enabled and configured the `phpdoc_shape_key_order` fixer ([#1683]), by [@localheinz]
 - Enabled and configured the `phpdoc_trailing_comma_in_multiline_shape` fixer ([#1684]), by [@localheinz]
+- Enabled the `phpdoc_type_indentation` fixer ([#1685]), by [@localheinz]
 
 ### Fixed
 
@@ -2563,6 +2564,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1682]: https://github.com/ergebnis/php-cs-fixer-config/pull/1682
 [#1683]: https://github.com/ergebnis/php-cs-fixer-config/pull/1683
 [#1684]: https://github.com/ergebnis/php-cs-fixer-config/pull/1684
+[#1685]: https://github.com/ergebnis/php-cs-fixer-config/pull/1685
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

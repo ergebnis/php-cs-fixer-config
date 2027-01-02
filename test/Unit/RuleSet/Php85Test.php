@@ -848,7 +848,7 @@ final class Php85Test extends ExplicitRuleSetTestCase
             ],
             'phpdoc_trim' => true,
             'phpdoc_trim_consecutive_blank_line_separation' => true,
-            'phpdoc_type_indentation' => false,
+            'phpdoc_type_indentation' => true,
             'phpdoc_types' => [
                 'exclude' => [],
                 'groups' => [

@@ -685,9 +685,7 @@ final class Php74
                 'phpdoc_no_empty_return' => true,
                 'phpdoc_no_package' => true,
                 'phpdoc_no_useless_inheritdoc' => true,
-                'phpdoc_nullable_type' => [
-                    'syntax' => 'union',
-                ],
+                'phpdoc_nullable_type' => false,
                 'phpdoc_order' => [
                     'order' => [
                         'deprecated',

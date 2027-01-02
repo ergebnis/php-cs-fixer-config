@@ -47,7 +47,10 @@ final class Fixers
      */
     public static function fromIterable($iterable): self
     {
-        if (!\is_array($iterable) && !$iterable instanceof \Traversable) {
+        if (
+            !\is_array($iterable)
+            && !$iterable instanceof \Traversable
+        ) {
             $type = \gettype($iterable);
 
             if (\is_object($iterable)) {

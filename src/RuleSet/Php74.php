@@ -351,7 +351,15 @@ final class Php74
                     'omit_public_visibility_set_visibility_present' => false,
                 ],
                 'multiline_comment_opening_closing' => true,
-                'multiline_control_structure_condition' => false,
+                'multiline_control_structure_condition' => [
+                    'control_structures' => [
+                        'do_while',
+                        'elseif',
+                        'if',
+                        'while',
+                    ],
+                    'minimum_predicates' => 2,
+                ],
                 'multiline_promoted_properties' => false,
                 'multiline_string_to_heredoc' => true,
                 'multiline_whitespace_before_semicolons' => [

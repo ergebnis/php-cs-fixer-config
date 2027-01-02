@@ -15,6 +15,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Added `match` to the `statements` option of the `blank_line_before_statement` fixer in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1666]), by [@localheinz]
 - Enabled the `blank_line_between_statement_groups` fixer ([#1667]), by [@localheinz]
 - Set the `multi_line_minimum_number_of_items` option of the `class_definition` fixer to `2` ([#1668]), by [@localheinz]
+- Set the `space_before_named_argument` option of the `colon_space` fixer to `none` in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1669]), by [@localheinz]
 
 ### Fixed
 
@@ -2531,6 +2532,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1666]: https://github.com/ergebnis/php-cs-fixer-config/pull/1666
 [#1667]: https://github.com/ergebnis/php-cs-fixer-config/pull/1667
 [#1668]: https://github.com/ergebnis/php-cs-fixer-config/pull/1668
+[#1669]: https://github.com/ergebnis/php-cs-fixer-config/pull/1669
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

@@ -486,6 +486,7 @@ final class Php83
                         'others',
                         'return',
                         'switch_case',
+                        'ternary_condition',
                         'yield',
                         'yield_from',
                     ],

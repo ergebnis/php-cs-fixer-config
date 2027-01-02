@@ -483,6 +483,7 @@ final class Php53Test extends ExplicitRuleSetTestCase
                     'others',
                     'return',
                     'switch_case',
+                    'ternary_condition',
                 ],
             ],
             'no_unneeded_final_method' => [

@@ -461,6 +461,7 @@ final class Php53
                         'others',
                         'return',
                         'switch_case',
+                        'ternary_condition',
                     ],
                 ],
                 'no_unneeded_final_method' => [

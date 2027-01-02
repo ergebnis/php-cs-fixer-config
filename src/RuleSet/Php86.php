@@ -191,7 +191,7 @@ final class Php86
                 'declare_strict_types' => [
                     'strategy' => 'enforce',
                 ],
-                'define_call' => false,
+                'define_call' => true,
                 'dir_constant' => true,
                 'doctrine_annotation_array_assignment' => [
                     'ignored_tags' => Doctrine::IGNORED_TAGS,

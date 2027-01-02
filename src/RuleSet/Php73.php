@@ -115,7 +115,7 @@ final class Php73
                     ],
                 ],
                 'blank_line_between_import_groups' => false,
-                'blank_line_between_statement_groups' => false,
+                'blank_line_between_statement_groups' => true,
                 'blank_lines_before_namespace' => [
                     'max_line_breaks' => 2,
                     'min_line_breaks' => 2,

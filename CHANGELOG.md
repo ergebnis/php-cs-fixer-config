@@ -13,6 +13,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Updated `friendsofphp/php-cs-fixer` ([#1661]), by [@dependabot]
 - Enabled and configured the `blank_line_after_statement` instead of the `ErickSkrauch/line_break_after_statements` fixer ([#1663]), by [@localheinz]
 - Added `match` to the `statements` option of the `blank_line_before_statement` fixer in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1666]), by [@localheinz]
+- Enabled the `blank_line_between_statement_groups` fixer ([#1667]), by [@localheinz]
 
 ### Fixed
 
@@ -2527,6 +2528,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1663]: https://github.com/ergebnis/php-cs-fixer-config/pull/1663
 [#1664]: https://github.com/ergebnis/php-cs-fixer-config/pull/1664
 [#1666]: https://github.com/ergebnis/php-cs-fixer-config/pull/1666
+[#1667]: https://github.com/ergebnis/php-cs-fixer-config/pull/1667
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

@@ -19,6 +19,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 - Enabled the `define_call` fixer in the `Config\RuleSet\Php80`, `Config\RuleSet\Php81`, `Config\RuleSet\Php82`, `Config\RuleSet\Php83`, `Config\RuleSet\Php84`, `Config\RuleSet\Php85`, and `Config\RuleSet\Php86` rule sets ([#1670]), by [@localheinz]
 - Enabled the `exit_parentheses` fixer ([#1671]), by [@localheinz]
 - Enabled the `fully_multiline_array` fixer ([#1672]), by [@localheinz]
+- Enabled the `long_to_shorthand_operator_for_complex_targets` fixer ([#1673]), by [@localheinz]
 
 ### Fixed
 
@@ -2539,6 +2540,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1670]: https://github.com/ergebnis/php-cs-fixer-config/pull/1670
 [#1671]: https://github.com/ergebnis/php-cs-fixer-config/pull/1671
 [#1672]: https://github.com/ergebnis/php-cs-fixer-config/pull/1672
+[#1673]: https://github.com/ergebnis/php-cs-fixer-config/pull/1673
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

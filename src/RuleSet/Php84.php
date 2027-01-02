@@ -162,7 +162,7 @@ final class Php84
                 'clean_namespace' => true,
                 'colon_space' => [
                     'space_before_case' => 'none',
-                    'space_before_named_argument' => 'ignore',
+                    'space_before_named_argument' => 'none',
                     'space_before_return_type' => 'none',
                 ],
                 'combine_consecutive_issets' => true,

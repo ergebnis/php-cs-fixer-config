@@ -11,6 +11,7 @@ For a full diff see [`6.69.1...main`][6.69.1...main].
 ### Changed
 
 - Updated `friendsofphp/php-cs-fixer` ([#1661]), by [@dependabot]
+- Enabled and configured the `blank_line_after_statement` instead of the `ErickSkrauch/line_break_after_statements` fixer ([#1663]), by [@localheinz]
 
 ### Fixed
 
@@ -2518,6 +2519,7 @@ For a full diff see [`d899e77...1.0.0`][d899e77...1.0.0].
 [#1635]: https://github.com/ergebnis/php-cs-fixer-config/pull/1635
 [#1661]: https://github.com/ergebnis/php-cs-fixer-config/pull/1661
 [#1662]: https://github.com/ergebnis/php-cs-fixer-config/pull/1662
+[#1663]: https://github.com/ergebnis/php-cs-fixer-config/pull/1663
 
 [@dependabot]: https://github.com/apps/dependabot
 [@linuxjuggler]: https://github.com/linuxjuggler

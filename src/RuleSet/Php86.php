@@ -107,6 +107,7 @@ final class Php86
                         'if',
                         'include',
                         'include_once',
+                        'match',
                         'phpdoc',
                         'require',
                         'require_once',

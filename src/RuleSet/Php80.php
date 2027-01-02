@@ -105,6 +105,7 @@ final class Php80
                         'if',
                         'include',
                         'include_once',
+                        'match',
                         'phpdoc',
                         'require',
                         'require_once',
